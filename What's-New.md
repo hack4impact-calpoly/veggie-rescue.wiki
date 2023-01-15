@@ -26,3 +26,5 @@ Talk about next weeks tasks (15 mins)
 
 Free-time; collaborate on components, or go study for midterms. (30 mins)
 </details>
+
+# All Hands Notes
