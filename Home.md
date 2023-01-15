@@ -9,6 +9,7 @@ Welcome to the Veggie Rescue wiki!
 - [[Veggie Rescue Information]]
 - [[Veggie Rescue PRD]]
 - [[Docs]]
+- [[Getting Started Guide]]
 
 # Departments
 
