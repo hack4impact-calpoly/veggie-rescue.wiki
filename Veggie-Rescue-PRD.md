@@ -53,17 +53,17 @@ Summary of the high level pain, followed by the specific pain points below.
 
 # 👩‍🎤 USERS
 
-[[User Personas](https://www.notion.so/17a11129808d4ce5ad5e4c58018e2505)](https://www.notion.so/17a11129808d4ce5ad5e4c58018e2505)
+[User Personas](https://www.notion.so/17a11129808d4ce5ad5e4c58018e2505)]
 
-[[User Stories](https://www.notion.so/81996298190d43e99472f64dfd165474)](https://www.notion.so/81996298190d43e99472f64dfd165474)
+[User Stories](https://www.notion.so/81996298190d43e99472f64dfd165474)]
 
 ## 👩‍💻 Implementation (MVP)
 
-[[Features - DRIVER IPAD APP 1](https://www.notion.so/1148e306d8504195862edbdda746104e)](https://www.notion.so/1148e306d8504195862edbdda746104e)
+[Features - DRIVER IPAD APP 1](https://www.notion.so/1148e306d8504195862edbdda746104e)
 
-[[Features - ADMIN WEB APP 1](https://www.notion.so/faae9d39866c4fa19799eb6f06654393)](https://www.notion.so/faae9d39866c4fa19799eb6f06654393)
+[Features - ADMIN WEB APP 1](https://www.notion.so/faae9d39866c4fa19799eb6f06654393)
 
-[[App Flow Concept #1](https://www.notion.so/App-Flow-Concept-1-73f97ffa32f34c90a000f1cd4b236e79)](https://www.notion.so/App-Flow-Concept-1-73f97ffa32f34c90a000f1cd4b236e79)
+[App Flow Concept #1](https://www.notion.so/App-Flow-Concept-1-73f97ffa32f34c90a000f1cd4b236e79)
 
 ## 👨🏽‍🔧User Journey  ****
 
@@ -79,7 +79,7 @@ Goal: Find a solution for **Eddy** which eliminates having to log everything dow
 
 ## User Journey Map
 
-[[Eddy 's Journey 1](https://www.notion.so/440ab0cee6d54357bce3eea028a1942a)](https://www.notion.so/440ab0cee6d54357bce3eea028a1942a)
+[Eddy 's Journey 1](https://www.notion.so/440ab0cee6d54357bce3eea028a1942a)
 
 ## 👩🏾‍💻User Journey  ****
 
@@ -95,7 +95,7 @@ Goal: Find a solution for Marta/
 
 ## User Journey Map  ****
 
-[[Marta 's Journey 2](https://www.notion.so/55248eb2d66e42f28e56f0fc71e75771)](https://www.notion.so/55248eb2d66e42f28e56f0fc71e75771)
+[Marta 's Journey 2](https://www.notion.so/55248eb2d66e42f28e56f0fc71e75771)
 
 ---
 
@@ -103,7 +103,7 @@ Goal: Find a solution for Marta/
 
 ### Tech spec
 
-[[Tech Spec](https://www.notion.so/Tech-Spec-f7d9fbe7ae4f4f37ac4f59b0c4ba1173)](https://www.notion.so/Tech-Spec-f7d9fbe7ae4f4f37ac4f59b0c4ba1173)
+[Tech Spec](https://www.notion.so/Tech-Spec-f7d9fbe7ae4f4f37ac4f59b0c4ba1173)
 
 ### Mocks / Design
 
