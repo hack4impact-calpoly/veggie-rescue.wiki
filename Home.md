@@ -1,4 +1,4 @@
-Welcome to the veggie-rescue wiki!
+Welcome to the Veggie Rescue wiki!
 
 # Team
 - [What's New]()
