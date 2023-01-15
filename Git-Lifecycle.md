@@ -10,11 +10,11 @@ Terminology Explained
 
 ## Summary
 
-Our [[GitHub repository](https://github.com/hack4impact-calpoly/veggie-rescue/tree/main)](https://github.com/hack4impact-calpoly/veggie-rescue/tree/main) has two primary branches: `main` and `develop`.
+Our [GitHub repository](https://github.com/hack4impact-calpoly/veggie-rescue/tree/main) has two primary branches: `main` and `develop`.
 
-`[main](https://github.com/hack4impact-calpoly/veggie-rescue/tree/main)` is production-ready at all times. Features are only merged into main when they’re complete and fully functional. For the most part you won’t have to deal with this branch; tech leads will help oversee merging into `main` when the time comes. 
+[main](https://github.com/hack4impact-calpoly/veggie-rescue/tree/main) is production-ready at all times. Features are only merged into main when they’re complete and fully functional. For the most part you won’t have to deal with this branch; tech leads will help oversee merging into `main` when the time comes. 
 
-`[develop](https://github.com/hack4impact-calpoly/veggie-rescue/tree/develop)` is what you’ll be branching off of and making pull requests into. This is the branch developers will mainly be using.
+[develop](https://github.com/hack4impact-calpoly/veggie-rescue/tree/develop) is what you’ll be branching off of and making pull requests into. This is the branch developers will mainly be using.
 
 ## Git Lifecycle
 
