@@ -16,6 +16,8 @@ This will create a copy of our GitHub repository in the desired location.
 3. Create a file named `.env` in this directory. Ask your tech lead to send you the contents of this file on Slack if they haven't already. 
 4. run `npm start dev`
 
+You should now be able to view the app on `localhost:3000`
+
 ## Creating a Driver Account
 1. Ask your tech lead for the admin credentials or look in the Slack.
 2. Log into the admin account on `localhost:3000/Admin`. We ask that you don't make any changes to this page other than adding yourself as a driver. 
