@@ -24,3 +24,5 @@ This will create a copy of our GitHub repository in the desired location.
 5. Now, if you navigate to `localhost:3000` you can log in as a driver with your pin. 
 
 Now you can familiarize yourself with both the Admin and Driver side of our application. If you spot a bug or something doesn't seem to be working correctly, please **[CREATE A BUG REPORT](https://github.com/hack4impact-calpoly/veggie-rescue/issues/new/choose)** 
+
+If you have any issues during set up do your best to troubleshoot; copying and pasting the error message into Google works pretty well a lot of the time. But if you're unsure or become stuck on something don't hesitate to reach out to your tech leads!! 
