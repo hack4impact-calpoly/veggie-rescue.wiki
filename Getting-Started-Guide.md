@@ -7,7 +7,7 @@ This will create a copy of our GitHub repository in the desired location.
 
 ## Running frontend
 1. Make sure you're in the frontend directory using `cd frontend`
-2. Make sure all packages are up to date with `npm i`
+2. Make sure all packages are up to date with `npm i --legacy-peer-deps`
 3. run `npm run start`
 
 ## Running backend
