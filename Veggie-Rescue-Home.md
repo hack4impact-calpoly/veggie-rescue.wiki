@@ -1,7 +1,7 @@
 Welcome to the Veggie Rescue wiki!
 
 # Team
-- [What's New](What'sNew)
+- [What's New](What's\New)
 - [Team Mission]()
 - [Team Members]()
 
