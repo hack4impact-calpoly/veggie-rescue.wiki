@@ -30,7 +30,7 @@ When you are assigned a task and are ready to start developing, you can follow t
     
 2. **If you aren’t already on the development branch, run `git checkout develop`** to switch to this branch.
 3. **Run `git pull origin develop`**  to fetch and merge the latest changes from this branch.
-4. **Run** `**git checkout -b <branch-name> develop`** to create and switch to a new branch off of develop.
+4. **Run** **`git checkout -b <branch-name> develop`** to create and switch to a new branch off of develop.
     
     Follow this branch-naming convention:
     
@@ -66,12 +66,12 @@ When you are assigned a task and are ready to start developing, you can follow t
 
 ***When you are ready to commit changes:***
 
-1. **Run** `**git status`** to make sure everything is as expected.
-2. **Run** `**git add .`** to stage all files.
+1. **Run** **`git status`** to make sure everything is as expected.
+2. **Run** **`git add .`** to stage all files.
     
     You can also do `git add <filename>` or `git add *.tsx` or similar to include only certain files in the commit.
     
-3. `**git commit -m "<message>"`** 
+3. **`git commit -m "<message>"`** 
     
     The commit message should follow the below convention (’type’ is the same as for branch naming) and usually explains **what** was changed and **why**.
     
